@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description" content="Короткий опис сторінки." />
+
+    <title>WebForge Starter</title>
+
+    <link rel="icon" href="./favicon/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png" />
+    <link rel="manifest" href="./favicon/site.webmanifest" />
+
+    <script type="module" crossorigin src="./index.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index--kUYf6RM.css">
+  </head>
+
+  <body>
+    <header class="header" id="header">
+  <div class="container header-container">
+    <a href="/index.html">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEcAAABBCAYAAACD6bkCAAAACXBIWXMAABYlAAAWJQFJUiTwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAABS5JREFUeAHtm91x4zoMhU8JLgEluAR1cNOB2UG2A7MDbwdmBylBJaSElJAS9oYTYQRS/AFFKaNd+5vRQyQIBI9IgJQcAHj/Oj6+DoKO+2R/zlyn6br3e0IdbzNO9+TsfVufX8cVOmjyN6IT7+QPdALdJ1t/5MTxHfycbGoCnSYbbj9nO4h2awIR5j69oxOCTiApjEEZftIlgWJhqOLToC4Qoe1hq6CK0xZhmJJArcIwBnmBCDsIU3O+RhgmJdBaYRiDpUCEHYVBppEeYZhYoB5hGCPiuuEHhGFINNYrDCMF2qoTBmGMuwvDvIlGPzdoVE6lUpJugRA+xBu2wcflp+tL6qKcSlsM1zjHaMt8CRKxyRF5RR+EOdbFMiDOMYQ+gVLJV1PmS1AiJoN+gc4IR2IwcmJhSsFoKFWltQJRIRaD9QJdEI5AKy/mhNEElUJTrlsFIkUMBu0CXREmdisv3qCrShQFV+qMtlzHAmnbpoKtgU4gH78cFP4YYyMOzqAOiSD/K9i0TEEpUE7wl0afRtjnYpTVM+vbnxigh5DfdDID2pI3oR6DF6gleZ+RjjNOvK259J/lgjDx8jHgwZGJN1uZHhGZeP3qn8WxeGAIYeL9jTnfjHhgCOEWY4DurWPA63RoGfD9BErO/fy+QI9v32I7fGXjqcOV6IYVlYmdaFaUF8xDNLfOOaNtlSoTZe9OPfY3Yt5l87naMiTAQNcZKYxDGav0KYO26Eeu9n9P517EuV9YgUG5My3CMLbic0thCGHi/SXOb1KZDNKdWSMMYzM+txbmA2Hijc+/YQMMws70CMPYyOeWwgxYJl6muTJpMFgurx36sAmfFn28Ypl4mVWVSYsTDb9jG0aEnekhlXgZOTKbKpMGOZVKCbWF60Y++bt6rvq8Fq51E+cYg36B4hxjV/okpBOvvL7bnikWhjFYL1AsDGMbfQ7IJ15gh8okyQnDGLQLlBOGsUqfpcSL6W8WZtPK5KkJwxjoBaoJw9iKz1LijW1SI6obVt0pbA3qlYCgE4axwp6mc3HitZl7r4p4urBoS2B+r+LnNRVsHNqqhcUcAyFMvC+Ze3atTEdkQDnxMnLnb/EAyJHgF56UsfPnd6tMR0STeD27VqajoU28zBt2rExHghAmXlOx370ypfBPjxrth4rNueJzQJh4NZ3lEfajlckH5wPVBEiYn/aQsTmhPPS1iTfV9o+NGMZhHtqlxgm6XzqcCnZyajj8JQnVoSwQoe33ObG99yl/Z2hRh0U+RFVySAtEWPfLLnnfH+gTLyMr0yFwCAUirBOGkZ9FtInXcxVxEA6EwxxYjzAXlBOvFyC1bzr8nskhfOKENgjlxHvHLJqkZ8/k2/BiG3xX0l3yFCHMFdoyLxmne++Ja3fUc1tpCxHjRXBYvqPm9gkbQQinEifFFoFOWL6fYe5Ij0hZ/lu+dhDCB+nvHRF+/Vwz8osNSYcObQINSHfSIJ/L1uyZKPIzVK4TVkIVRw56gQakSzCvdeIq+In2ykTQdVzajVgBKRty0K+keUifKnbyt3naykRoGxH++oiVla+lIQedQJyQbwUbWZlaOrrJVNHy0diQQ/21wYDyVwV/nUeNQ/sU6RHGr6PGlvtb1wQae4twVPh8c0f4couTNiHs+CXyNWC7EXOYF2YGy/0VT0sb2RKW66t3bP8ffoQfnpo1BsyfXwzKI8/bxIKymFutegkHE6gVn9MG7PeCi/CXC7Q3hKdARQhPgYoQngIVITwFKkKYBbJ4soDwvYo+/Q+vg0SbZpGquAAAAABJRU5ErkJggg==" alt="Stitch logo" width="42" height="42" />
+      Stitch
+    </a>
+
+    <nav class="nav header-nav" aria-label="Main navigation">
+      <ul class="nav-list header-nav-list">
+        <li class="nav-item header-nav-item"><a href="#manifesto">Manifesto</a></li>
+        <li class="nav-item header-nav-item"><a href="#process">The Process</a></li>
+        <li class="nav-item header-nav-item"><a href="#works">Our Works</a></li>
+        <li class="nav-item header-nav-item"><a href="#principles">Our Principles</a></li>
+        <li class="nav-item header-nav-item"><a href="#materials">Materials</a></li>
+        <li class="nav-item header-nav-item"><a href="#testimonials">Testimonials</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn header-btn-link" href="#contact">Start Your Creation</a>
+
+    <button
+      class="burger-menu-btn js-open-menu"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="mobile-menu">
+      <svg class="burger-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <use href="./icons/sprite.svg#icon-menu"></use>
+      </svg>
+    </button>
+  </div>
+</header>
+
+
+    <main>
+      <section class="hero-section section" id="hero">
+  <div class="container hero-container">
+    <h1 class="hero-title">Clothing Designed for <span class="accent-color"></span>One. You.</h1>
+    <p class="hero-text"
+      >Forget the ordinary. We create exceptional, made-to-measure pieces designed exclusively for
+      your story. Tell us your idea, and let’s craft something timeless, together.</p
+    >
+    <a class="btn hero-btn-link" href="#process"> How It Works </a>
+  </div>
+</section>
+
+      <section class="section manifesto-section" id="manifesto">
+  <div class="container manifesto-container">
+    <h2 class="section-title">For the Ones Who Stand Out.</h2>
+    <p class="manifesto-description"
+      >Your style is your signature. It’s too unique to be found on a rack. We exist for those who
+      choose to create their own lane, not just follow the hype.</p
+    >
+    <ul class="manifesto-list">
+      <li class="manifesto-item">
+        <svg class="manifesto-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <use href="./icons/sprite.svg#pattern"></use>
+        </svg>
+        <h3 class="manifesto-subtitle">Break the Mold</h3>
+        <p class="manifesto-text"
+          >Fast fashion wants you to blend in. We believe in standing out. Forget the sea of
+          sameness and predictable trends; your personal style deserves more.</p
+        >
+      </li>
+      <li class="manifesto-item">
+        <svg class="manifesto-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <use href="./icons/sprite.svg#nights_stay"></use>
+        </svg>
+        <h3 class="manifesto-subtitle">As Original As You</h3>
+        <p class="manifesto-text"
+          >We don't do duplicates. Every single piece is conceptualized and crafted to be a
+          one-of-a-kind statement, ensuring what you wear is exclusively yours.</p
+        >
+      </li>
+      <li class="manifesto-item">
+        <svg class="manifesto-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <use href="./icons/sprite.svg#pan_tool"></use>
+        </svg>
+        <h3 class="manifesto-subtitle">For the Rule-Breakers</h3>
+        <p class="manifesto-text"
+          >This is for the creators, the non-conformists, and the individuals who dare to be
+          different. We provide the canvas for your vision, not the other way around.</p
+        >
+      </li>
+      <li class="manifesto-item">
+        <svg class="manifesto-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <use href="./icons/sprite.svg#user_attributes"></use>
+        </svg>
+        <h3 class="manifesto-subtitle">Wear Your Identity</h3>
+        <p class="manifesto-text"
+          >This is more than streetwear. It's a form of self-expression, a piece of your narrative.
+          We don’t just make clothes; we craft armor for your story.</p
+        >
+      </li>
+    </ul>
+  </div>
+</section>
+
+      <section class="process-section section" id="process">
+  <div class="container process-container">
+    <h2 class="section-title process-title">From Concept to Reality.</h2>
+    <ol class="process-list">
+      <li class="process-item">
+        <spam class="process-subtitle">Share Your Vision</spam>
+        <p class="process-text"
+          >It all begins with your idea. Whether it's a concept in your head, a rough sketch, or a
+          collection of inspirations, this is where our collaboration starts. During our initial
+          one-on-one consultation, we'll dive deep into what you want to create, discussing
+          everything from the desired silhouette and function to the specific story you want your
+          piece to tell.</p
+        >
+      </li>
+      <li class="process-item">
+        <spam class="process-subtitle">The Design & Blueprint</spam>
+        <p class="process-text"
+          >Once we understand your vision, our designers get to work translating your ideas into
+          detailed sketches and digital mockups. This is a collaborative phase where you'll see your
+          concept take its first visual form and have the opportunity to provide feedback. We will
+          refine the design together until every element, from the fabric choice to the smallest
+          hardware detail, is absolutely perfect.</p
+        >
+      </li>
+      <li class="process-item">
+        <spam class="process-subtitle">The Art of the Craft</spam>
+        <p class="process-text"
+          >This is where the magic happens. Our skilled artisans take the approved design and bring
+          it into the physical world. Using premium, carefully sourced materials and precision
+          techniques, we meticulously cut, stitch, and construct your garment. We focus on
+          durability and a flawless finish, ensuring your custom piece is not only stylish but also
+          built to last.</p
+        >
+      </li>
+      <li class="process-item">
+        <spam class="process-subtitle">Your One-of-One Is Ready</spam>
+        <p class="process-text"
+          >The final and most exciting step is getting your unique creation into your hands. Your
+          finished piece is carefully inspected, professionally packaged, and delivered to you. This
+          isn't just another item of clothing; it's a one-of-one garment that represents your
+          personal narrative and style, crafted with zero compromises.</p
+        >
+      </li>
+    </ol>
+  </div>
+</section>
+
+      <section class="section works-section" id="works">
+  <div class="container works-container">
+    <h2 class="section-titleworks-title">Our Latest Creations</h2>
+    <p class="works-text"
+      >Every piece you see here is a one-of-a-kind creation, born from a unique idea and built for a
+      specific individual. We never make the same thing twice. This gallery is a testament to that
+      promise and a showcase of what’s possible when you break free from the ordinary.</p
+    >
+    <ul class="works-list">
+      <li class="works-item">
+        <source
+          srcset="./assets/portfolio1-DaezvXZu.jpg 1x, ./assets/portfolio1@2x-DJmA0pO3.jpg 2x" />
+
+        <img
+          class="works-foto"
+          src="./assets/portfolio1-DaezvXZu.jpg"
+          alt="Man walking down a narrow street wearing an embroidered bomber jacket"
+          width="634"
+          height="356"
+      /></li>
+      <li class="works-item">
+        <source
+          srcset="./assets/portfolio2-14KPX9ba.jpg 1x, ./assets/portfolio2@2x-Dy682BPj.jpg 2x" />
+        <img
+          class="works-foto"
+          src="./assets/portfolio2-14KPX9ba.jpg"
+          alt="Young woman with curly hair sitting on concrete steps in an oversized hoodie"
+          width="634"
+          height="356"
+      /></li>
+      <li class="works-item">
+        <source
+          srcset="./assets/portfolio3-B0tlOrYK.jpg 1x, ./assets/portfolio3@2x-D4UQLc1J.jpg 2x" />
+
+        <img
+          class="works-foto"
+          src="./assets/portfolio3-B0tlOrYK.jpg"
+          alt="Man in a denim jacket and relaxed trousers crossing a busy city crosswalk"
+          width="634"
+          height="356"
+      /></li>
+      <li class="works-item">
+        <source
+          srcset="./assets/portfolio4-BbDO2H6S.jpg 1x, ./assets/portfolio4@2x-DHNGrbUj.jpg 2x" />
+
+        <img
+          class="works-foto"
+          src="./assets/portfolio4-BbDO2H6S.jpg"
+          alt="Person in a utility vest sitting on a rooftop ledge overlooking a city skyline"
+          width="634"
+          height="356"
+      /></li>
+      <li class="works-item">
+        <source
+          srcset="./assets/portfolio5-DSGWks1V.jpg 1x, ./assets/portfolio5@2x-JmThlDa9.jpg 2x" />
+
+        <img
+          class="works-foto"
+          src="./assets/portfolio5-DSGWks1V.jpg"
+          alt="Smiling woman in a dark coat sitting by a train window looking out at the landscape"
+          width="634"
+          height="356"
+      /></li>
+      <li class="works-item">
+        <source
+          srcset="./assets/portfolio6-6HUlT6QU.jpg 1x, ./assets/portfolio6@2x-PtHgG357.jpg 2x" />
+        <img
+          class="works-foto"
+          src="./assets/portfolio6-6HUlT6QU.jpg"
+          alt="Close-up of a custom denim jacket sleeve with an embroidered star patch hanging against a brick wall"
+          width="634"
+          height="356"
+      /></li>
+    </ul>
+  </div>
+</section>
+
+      <section class="section principles-section">
+  <div class="container principles container">
+    <h2 class="section-title-principles-title">Crafted with Intention, Not for the Masses.</h2>
+    <p class="principles-description"
+      >In an industry built on speed and disposability, we choose to focus on what truly matters.
+      We're not just making clothes; we're building lasting pieces that represent a higher standard
+      of quality and a deeper connection to personal style. Every garment is a statement against the
+      ordinary.</p
+    >
+    <ul class="principles-list">
+      <li class="principles-item">
+        <p class="principles-subtitle">Uncompromising Quality</p>
+        <p class="principles-text"
+          >We source only premium, durable materials and use meticulous construction techniques.
+          Every stitch, seam, and detail is executed with precision, ensuring your piece not only
+          looks incredible but is built to withstand the test of time and city life.</p
+        >
+      </li>
+      <li class="principles-item">
+        <p class="principles-subtitle">Radical Collaboration</p>
+        <p class="principles-text"
+          >Your vision is the starting point for everything we do. We believe the best ideas come
+          from a true creative partnership. You're not just a customer; you are our collaborator
+          from the initial concept to the final, one-of-a-kind product.</p
+        >
+      </li>
+    </ul>
+    <source srcset="./assets/about-D1L3OSDr.jpg 1x, ./assets/about@2x-DuBokSLC.jpg 2x" />
+
+    <img
+      class="principles-img"
+      src="./assets/about-D1L3OSDr.jpg"
+      alt="Craftsperson working on dark fabric at a sewing machine in a studio with hanging textiles"
+      width="616"
+      height="658" />
+  </div>
+</section>
+
+      <section class="section materials-section" id="materials">
+  <div class="container materials-container">
+    <ul class="materials-list">
+      <li class="materials-item">
+        <source
+          srcset="./assets/material1-BvB7ZNzE.jpg 1x, ./assets/material1@2x-5mpGIo_6.jpg 2x" />
+        <img
+          class="materials-img"
+          src="./assets/material1-BvB7ZNzE.jpg"
+          alt=""
+          width="253"
+          height="873" />
+        <p class="materials-subtitle">Raw Selvedge Denim</p>
+        <p class="materials-text"
+          >Built to last. This iconic fabric doesn't wear out; it wears in, telling a unique story
+          over time.</p
+        >
+      </li>
+      <li class="materials-item">
+        <source
+          srcset="./assets/material2-DqkERe90.jpg 1x, ./assets/material2@2x-uRLc445d.jpg 2x" />
+        <img
+          class="materials-img"
+          src="./assets/material2-DqkERe90.jpg"
+          alt=""
+          width="253"
+          height="873" />
+        <p class="materials-subtitle">Technical Ripstop</p>
+        <p class="materials-text"
+          >Your shield against the city. Lightweight, durable, and water-resistant for unpredictable
+          urban life.</p
+        >
+      </li>
+      <li class="materials-item">
+        <source
+          srcset="./assets/material3-BozMea1v.jpg 1x, ./assets/material3@2x-C_bbzRu6.jpg 2x" />
+        <img
+          class="materials-img"
+          src="./assets/material3-BozMea1v.jpg"
+          alt=""
+          width="253"
+          height="873" />
+        <p class="materials-subtitle">Heavy-Grain Leather</p>
+        <p class="materials-text"
+          >Pure durability and character. A rugged material that gains more personality with every
+          single wear.</p
+        >
+      </li>
+      <li class="materials-item">
+        <source
+          srcset="./assets/material4-DR9BZVlE.jpg 1x, ./assets/material4@2x-DI-EpZ-u.jpg 2x" />
+        <img
+          class="materials-img"
+          src="./assets/material4-DR9BZVlE.jpg"
+          alt=""
+          width="253"
+          height="873" />
+        <p class="materials-subtitle">Heavyweight Fleece</p>
+        <p class="materials-text"
+          >Luxury you can feel. The foundation of comfort with a structured exterior and an
+          incredibly soft interior.</p
+        >
+      </li>
+      <li class="materials-item">
+        <source
+          srcset="./assets/material5-BTODsEyq.jpg 1x, ./assets/material5@2x-DG4nlPBN.jpg 2x" />
+        <img
+          class="materials-img"
+          src="./assets/material5-BTODsEyq.jpg"
+          alt=""
+          width="253"
+          height="873" />
+        <p class="materials-subtitle">Duck Canvas</p>
+        <p class="materials-text"
+          >Inspired by timeless workwear, this fabric offers a tough, structured frame and unmatched
+          reliability.</p
+        >
+      </li>
+    </ul>
+  </div>
+</section>
+
+      <section class="section testimonials-section">
+  <div class="container testimonials-container">
+    <h2 class="section-title testimonials-title">Real Stories, Real Style</h2>
+    <ul class="testimonials-list">
+      <li class="testimonials-item">
+        <p class="testimonials-text"
+          >"The entire process was a true collaboration. They took my scattered ideas and turned
+          them into a jacket that's better than I could have imagined. The quality is insane, and I
+          know for a fact no one else has this piece." "You can feel the difference in quality
+          instantly. This isn't fast fashion; it's a piece of wearable art that was built to last.
+          It’s the most 'me' item of clothing I own and I get compliments on it all the time.
+          Absolutely worth it." "I was so tired of seeing the same brands and logos everywhere.
+          Finding this service was a complete game-changer. They understood the vibe I was going for
+          and created a unique piece that truly stands out from the crowd." "I was a bit nervous
+          about the custom process, but they made it incredibly easy and intuitive. The
+          communication was excellent every step of the way, and they really listened to my feedback
+          to get every single detail perfect." "This is more than just a piece of clothing; it's my
+          personality in fabric form. They managed to capture my aesthetic perfectly and created
+          something that feels completely authentic to who I am. I've never felt more confident."</p
+        >
+        <p class="testimonials-autor">— Alex Chen</p>
+      </li>
+      <li class="testimonials-item">
+        <p class="testimonials-text"
+          >"The entire process was a true collaboration. They took my scattered ideas and turned
+          them into a jacket that's better than I could have imagined. The quality is insane, and I
+          know for a fact no one else has this piece." "You can feel the difference in quality
+          instantly. This isn't fast fashion; it's a piece of wearable art that was built to last.
+          It’s the most 'me' item of clothing I own and I get compliments on it all the time.
+          Absolutely worth it." "I was so tired of seeing the same brands and logos everywhere.
+          Finding this service was a complete game-changer. They understood the vibe I was going for
+          and created a unique piece that truly stands out from the crowd." "I was a bit nervous
+          about the custom process, but they made it incredibly easy and intuitive. The
+          communication was excellent every step of the way, and they really listened to my feedback
+          to get every single detail perfect." "This is more than just a piece of clothing; it's my
+          personality in fabric form. They managed to capture my aesthetic perfectly and created
+          something that feels completely authentic to who I am. I've never felt more confident."</p
+        >
+        <p class="testimonials-autor">— Jordan Smith</p>
+      </li>
+      <li class="testimonials-item">
+        <p class="testimonials-text"
+          >"The entire process was a true collaboration. They took my scattered ideas and turned
+          them into a jacket that's better than I could have imagined. The quality is insane, and I
+          know for a fact no one else has this piece." "You can feel the difference in quality
+          instantly. This isn't fast fashion; it's a piece of wearable art that was built to last.
+          It’s the most 'me' item of clothing I own and I get compliments on it all the time.
+          Absolutely worth it." "I was so tired of seeing the same brands and logos everywhere.
+          Finding this service was a complete game-changer. They understood the vibe I was going for
+          and created a unique piece that truly stands out from the crowd." "I was a bit nervous
+          about the custom process, but they made it incredibly easy and intuitive. The
+          communication was excellent every step of the way, and they really listened to my feedback
+          to get every single detail perfect." "This is more than just a piece of clothing; it's my
+          personality in fabric form. They managed to capture my aesthetic perfectly and created
+          something that feels completely authentic to who I am. I've never felt more confident."</p
+        >
+        <p class="testimonials-autor">— Maya Rodriguez</p>
+      </li>
+      <li class="testimonials-item">
+        <p class="testimonials-text"
+          >"The entire process was a true collaboration. They took my scattered ideas and turned
+          them into a jacket that's better than I could have imagined. The quality is insane, and I
+          know for a fact no one else has this piece." "You can feel the difference in quality
+          instantly. This isn't fast fashion; it's a piece of wearable art that was built to last.
+          It’s the most 'me' item of clothing I own and I get compliments on it all the time.
+          Absolutely worth it." "I was so tired of seeing the same brands and logos everywhere.
+          Finding this service was a complete game-changer. They understood the vibe I was going for
+          and created a unique piece that truly stands out from the crowd." "I was a bit nervous
+          about the custom process, but they made it incredibly easy and intuitive. The
+          communication was excellent every step of the way, and they really listened to my feedback
+          to get every single detail perfect." "This is more than just a piece of clothing; it's my
+          personality in fabric form. They managed to capture my aesthetic perfectly and created
+          something that feels completely authentic to who I am. I've never felt more confident."</p
+        >
+        <p class="testimonials-autor">— Ben Carter</p>
+      </li>
+      <li class="testimonials-item">
+        <p class="testimonials-text"
+          >"The entire process was a true collaboration. They took my scattered ideas and turned
+          them into a jacket that's better than I could have imagined. The quality is insane, and I
+          know for a fact no one else has this piece." "You can feel the difference in quality
+          instantly. This isn't fast fashion; it's a piece of wearable art that was built to last.
+          It’s the most 'me' item of clothing I own and I get compliments on it all the time.
+          Absolutely worth it." "I was so tired of seeing the same brands and logos everywhere.
+          Finding this service was a complete game-changer. They understood the vibe I was going for
+          and created a unique piece that truly stands out from the crowd." "I was a bit nervous
+          about the custom process, but they made it incredibly easy and intuitive. The
+          communication was excellent every step of the way, and they really listened to my feedback
+          to get every single detail perfect." "This is more than just a piece of clothing; it's my
+          personality in fabric form. They managed to capture my aesthetic perfectly and created
+          something that feels completely authentic to who I am. I've never felt more confident."</p
+        >
+        <p class="testimonials-autor">— Chloe Kim</p>
+      </li>
+      <li class="testimonials-item">
+        <p class="testimonials-text"
+          >"The entire process was a true collaboration. They took my scattered ideas and turned
+          them into a jacket that's better than I could have imagined. The quality is insane, and I
+          know for a fact no one else has this piece." "You can feel the difference in quality
+          instantly. This isn't fast fashion; it's a piece of wearable art that was built to last.
+          It’s the most 'me' item of clothing I own and I get compliments on it all the time.
+          Absolutely worth it." "I was so tired of seeing the same brands and logos everywhere.
+          Finding this service was a complete game-changer. They understood the vibe I was going for
+          and created a unique piece that truly stands out from the crowd." "I was a bit nervous
+          about the custom process, but they made it incredibly easy and intuitive. The
+          communication was excellent every step of the way, and they really listened to my feedback
+          to get every single detail perfect." "This is more than just a piece of clothing; it's my
+          personality in fabric form. They managed to capture my aesthetic perfectly and created
+          something that feels completely authentic to who I am. I've never felt more confident."</p
+        >
+        <p class="testimonials-autor">— Sam Miller</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+      <section class="section-contact-section">
+  <div class="container-contact-container">
+    <div class="form-wrapper">
+      <h2 class="section-title-contact-title">Bring Your Vision to Life</h2>
+      <p class="contact-text"
+        >You're in the right place. Share your thoughts with us, and we'll collaborate to make your
+        concept a reality.</p
+      >
+      <form action="" class="contact-form">
+        <label class="contact-field" id="user-name">
+          Name*
+          <input class="contact-input" type="text" name="user-name" placeholder="Your name" />
+        </label>
+        <label class="contact-field" id="user-email"
+          >Email*
+          <input class="contact-input" type="email" name="user-email" placeholder="Your email" />
+        </label>
+        <label class="contact-field" id="user-text"
+          >Describe Your Vision
+          <textarea
+            class="contact-texteria"
+            placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
+            name="user-text"></textarea>
+        </label>
+        <button class="btn contact-btn" type="submit">Start the Conversation</button></form
+      ></div
+    >
+    <source
+      class="contact-img-wrapper"
+      srcset="./assets/contact-Ch9n5ocq.jpg 1x, ./assets/contact@2x-PimErxFS.jpg 2x" />
+    <img
+      class="contact-img"
+      src="./assets/contact-Ch9n5ocq.jpg"
+      width="616"
+      height="734"
+      alt="Open sketchbook with clothing design drawings on a table surrounded by fabric swatches, measuring tape, and pens" />
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer" id="footer">
+  <div class="container footer-container">
+    <a href="./index.html" class="logo footer-logo">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEcAAABBCAYAAACD6bkCAAAACXBIWXMAABYlAAAWJQFJUiTwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAABS5JREFUeAHtm91x4zoMhU8JLgEluAR1cNOB2UG2A7MDbwdmBylBJaSElJAS9oYTYQRS/AFFKaNd+5vRQyQIBI9IgJQcAHj/Oj6+DoKO+2R/zlyn6br3e0IdbzNO9+TsfVufX8cVOmjyN6IT7+QPdALdJ1t/5MTxHfycbGoCnSYbbj9nO4h2awIR5j69oxOCTiApjEEZftIlgWJhqOLToC4Qoe1hq6CK0xZhmJJArcIwBnmBCDsIU3O+RhgmJdBaYRiDpUCEHYVBppEeYZhYoB5hGCPiuuEHhGFINNYrDCMF2qoTBmGMuwvDvIlGPzdoVE6lUpJugRA+xBu2wcflp+tL6qKcSlsM1zjHaMt8CRKxyRF5RR+EOdbFMiDOMYQ+gVLJV1PmS1AiJoN+gc4IR2IwcmJhSsFoKFWltQJRIRaD9QJdEI5AKy/mhNEElUJTrlsFIkUMBu0CXREmdisv3qCrShQFV+qMtlzHAmnbpoKtgU4gH78cFP4YYyMOzqAOiSD/K9i0TEEpUE7wl0afRtjnYpTVM+vbnxigh5DfdDID2pI3oR6DF6gleZ+RjjNOvK259J/lgjDx8jHgwZGJN1uZHhGZeP3qn8WxeGAIYeL9jTnfjHhgCOEWY4DurWPA63RoGfD9BErO/fy+QI9v32I7fGXjqcOV6IYVlYmdaFaUF8xDNLfOOaNtlSoTZe9OPfY3Yt5l87naMiTAQNcZKYxDGav0KYO26Eeu9n9P517EuV9YgUG5My3CMLbic0thCGHi/SXOb1KZDNKdWSMMYzM+txbmA2Hijc+/YQMMws70CMPYyOeWwgxYJl6muTJpMFgurx36sAmfFn28Ypl4mVWVSYsTDb9jG0aEnekhlXgZOTKbKpMGOZVKCbWF60Y++bt6rvq8Fq51E+cYg36B4hxjV/okpBOvvL7bnikWhjFYL1AsDGMbfQ7IJ15gh8okyQnDGLQLlBOGsUqfpcSL6W8WZtPK5KkJwxjoBaoJw9iKz1LijW1SI6obVt0pbA3qlYCgE4axwp6mc3HitZl7r4p4urBoS2B+r+LnNRVsHNqqhcUcAyFMvC+Ze3atTEdkQDnxMnLnb/EAyJHgF56UsfPnd6tMR0STeD27VqajoU28zBt2rExHghAmXlOx370ypfBPjxrth4rNueJzQJh4NZ3lEfajlckH5wPVBEiYn/aQsTmhPPS1iTfV9o+NGMZhHtqlxgm6XzqcCnZyajj8JQnVoSwQoe33ObG99yl/Z2hRh0U+RFVySAtEWPfLLnnfH+gTLyMr0yFwCAUirBOGkZ9FtInXcxVxEA6EwxxYjzAXlBOvFyC1bzr8nskhfOKENgjlxHvHLJqkZ8/k2/BiG3xX0l3yFCHMFdoyLxmne++Ja3fUc1tpCxHjRXBYvqPm9gkbQQinEifFFoFOWL6fYe5Ij0hZ/lu+dhDCB+nvHRF+/Vwz8osNSYcObQINSHfSIJ/L1uyZKPIzVK4TVkIVRw56gQakSzCvdeIq+In2ykTQdVzajVgBKRty0K+keUifKnbyt3naykRoGxH++oiVla+lIQedQJyQbwUbWZlaOrrJVNHy0diQQ/21wYDyVwV/nUeNQ/sU6RHGr6PGlvtb1wQae4twVPh8c0f4couTNiHs+CXyNWC7EXOYF2YGy/0VT0sb2RKW66t3bP8ffoQfnpo1BsyfXwzKI8/bxIKymFutegkHE6gVn9MG7PeCi/CXC7Q3hKdARQhPgYoQngIVITwFKkKYBbJ4soDwvYo+/Q+vg0SbZpGquAAAAABJRU5ErkJggg==" alt="Company logo" width="24" height="24" /> Stitch
+    </a>
+
+    <nav class="nav footer-nav" aria-label="Main navigation">
+      <ul class="nav-list footer-nav-list">
+        <li class="nav-item footer-nav-item"><a href="#manifesto">Manifesto</a></li>
+        <li class="nav-item footer-nav-item"><a href="#process">The Process</a></li>
+        <li class="nav-item footer-nav-item"><a href="#works">Our Works</a></li>
+        <li class="nav-item footer-nav-item"><a href="#principles">Our Principles</a></li>
+        <li class="nav-item footer-nav-item"><a href="#materials">Materials</a></li>
+        <li class="nav-item footer-nav-item"><a href="#testimonials">Testimonials</a></li>
+      </ul>
+    </nav>
+    <ul class="footer-social-list">
+      <li class="footer-social-item">
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noopener  noreferrer"
+          aria-label="Facebook">
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="/img/icons.svg#instagram"></use>
+          </svg>
+        </a>
+      </li>
+      <li class="footer-social-item">
+        <a href="https://x.com" target="_blank" rel="noopener  noreferrer" aria-label="X">
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="/img/icons.svg#x"></use>
+          </svg>
+        </a>
+      </li>
+      <li class="footer-social-item">
+        <a
+          href="https://youtube.com"
+          target="_blank"
+          rel="noopener  noreferrer"
+          aria-label="Youtube">
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="/img/icons.svg#youtube"></use>
+          </svg>
+        </a>
+      </li>
+    </ul>
+
+    <p class="footer-copy"> &copy; 2027 Stitch. All rights reserved. </p>
+  </div>
+</footer>
+
+
+    <div class="backdrop is-hidden" data-modal>
+  <div
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-describedby="modal-description">
+    <button
+      class="button-close modal-button-close js-close-modal"
+      type="button"
+      aria-label="Закрити">
+      <svg class="button-close-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <use href="./icons/sprite.svg#icon-close"></use>
+      </svg>
+    </button>
+
+    <div class="modal-content">
+      <h2 class="modal-subtitle" id="modal-title"> Залишити заявку </h2>
+
+      <p class="modal-text" id="modal-description"> Ми зв'яжемося з вами найближчим часом </p>
+
+      <form class="modal-form">
+        <div class="form-field">
+          <input
+            class="form-input"
+            type="text"
+            name="user-name"
+            id="user-name"
+            placeholder=" "
+            autocomplete="name"
+            required />
+          <label class="form-label" for="user-name">Ім'я</label>
+        </div>
+
+        <div class="form-field">
+          <input
+            class="form-input"
+            type="tel"
+            name="user-tel"
+            id="user-tel"
+            placeholder=" "
+            autocomplete="tel"
+            required />
+          <label class="form-label" for="user-tel">Телефон</label>
+        </div>
+
+        <div class="form-field">
+          <input
+            class="form-input"
+            type="email"
+            name="user-email"
+            id="user-email"
+            placeholder=" "
+            autocomplete="email"
+            required />
+          <label class="form-label" for="user-email">Email</label>
+        </div>
+
+        <button class="button modal-submit-btn" type="submit"> Відправити </button>
+
+        <p class="policy-text">
+          Натискаючи кнопку, ви погоджуєтесь з
+          <a href="#" class="policy-link">політикою конфіденційності</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</div>
+
+    <div class="mobile-menu js-menu-container" id="mobile-menu">
+  <div class="container mobile-menu-container">
+    <button
+      class="mobile-menu-button-close button-close js-close-menu"
+      type="button"
+      aria-label="Закрити меню">
+      <svg class="button-close-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <use href="./icons/sprite.svg#icon-close"></use>
+      </svg>
+    </button>
+
+    <a class="logo mobile-menu-logo" href="./index.html">
+      <svg class="logo-icon" width="72" height="40" aria-hidden="true">
+        <use href="./icons/sprite.svg#icon-logo"></use>
+      </svg>
+    </a>
+
+    <nav class="mobile-menu-nav" aria-label="Mobile navigation">
+      <ul class="mobile-menu-list list">
+        <li class="mobile-menu-item">
+          <a class="mobile-menu-link link" href="#">Section</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a class="mobile-menu-link link" href="#">Section</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a class="mobile-menu-link link" href="#">Section</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a class="mobile-menu-link link" href="#">Section</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="mobile-menu-decoration">
+      <svg width="140" height="140" viewBox="0 0 140 140" aria-hidden="true">
+        <use href="./icons/sprite.svg#icon-decoration"></use>
+      </svg>
+    </div>
+  </div>
+</div>
+
+    <a
+  href="#header"
+  class="button button-scroll button-scroll-up"
+  aria-label="Прокрутити сторінку вгору">
+  <svg class="button-scroll-icon" width="18" height="15" aria-hidden="true">
+    <use href="./icons/sprite.svg#icon-arrow"></use>
+  </svg>
+</a>
+
+<a
+  href="#footer"
+  class="button button-scroll button-scroll-down"
+  aria-label="Прокрутити сторінку вниз">
+  <svg class="button-scroll-icon" width="18" height="15" aria-hidden="true">
+    <use href="./icons/sprite.svg#icon-arrow"></use>
+  </svg>
+</a>
+
+
+  </body>
+</html>
