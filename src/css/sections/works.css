@@ -1,0 +1,38 @@
+.works-title {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.works-text {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.works-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+@media screen and (min-width: 768px) {
+
+    .works-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .works-item {
+        width: calc((100% - 12px)/2);
+    }
+}
+
+@media screen and (min-width: 1440px) {
+
+    .works-text {
+        width: 768px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}

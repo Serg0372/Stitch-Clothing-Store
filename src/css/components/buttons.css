@@ -1,102 +1,177 @@
 /*------------------- Базовий клас для всіх кнопок -------------------*/
-.button {
+.btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    color: var();
-    border: none;
-    border-radius: 0px;
-    opacity: 0.6;
-    transition: color var(--transition),
-        background-color var(--transition),
-        border-color var(--transition),
-        opacity var(--transition),
-        transform var(--transition);
+
+    padding: 12px 24px;
+    border: 1px solid var(--black);
+
+    color: var(--white);
+
+    background-color: var(--black);
+
+    transition: var(--transition);
+    transition-property: color, background-color;
 }
 
-.button:hover,
-.button:focus {
-    color: var();
-    background-color: var();
-    border-color: var();
-    opacity: 1;
-    transform: scale(1.1);
+.btn:hover,
+.btn:focus {
+    color: var(--black);
+    background-color: var(--white);
 }
-
-
-
-
-
-
-
-
 
 /* ------------------- Кнопка бургер меню ------------------- */
-.burger-menu {
-    background-color: transparent;
-    border: none;
-    padding: 0;
-    line-height: 0;
+.burger-menu,
+.button-close {
     cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--black);
+
+    color: var(--black);
+
+    background-color: transparent;
+
+    transition: var(--transition);
+    transition-property: color, background-color;
+
 }
 
+.burger-menu {
+    animation: burger-icon linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 20px;
+}
 
-@media screen and (min-width: 768px) {
+@media (max-width: 767.96px) {
+    @keyframes burger-icon {
+        from {
+            width: 40px;
+            height: 40px;
+        }
+
+        to {
+            width: 32px;
+            height: 32px;
+        }
+    }
+}
+
+.button-close:hover,
+.button-close:focus,
+.burger-menu:hover,
+.burger-menu:focus {
+    color: var(--white);
+    background-color: var(--black);
+}
+
+@media screen and (min-width: 1440px) {
     .burger-menu {
         display: none;
     }
 }
 
-@media screen and (min-width: 1200px) {}
-
-
-
-/* ------------------- Кнопка закриття (Modal / Menu) ------------------- */
-.button-close {
-    position: absolute;
-    width: 16px;
-    height: 16px;
-    background-color: transparent;
-    border: none;
-}
-
-.button-close:hover {
-    transform: rotate(90deg);
-}
-
-.mobile-menu-button-close {
-    top: 16px;
-    right: 16px;
-}
-
-
-
-
 /* ------------------- Кнопка прокрутки -------------------*/
 .button-scroll {
     position: fixed;
     z-index: 90;
-    width: 48px;
-    height: 48px;
+    right: 10px;
+    bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+    border: 2px solid var(--black);
     border-radius: 50%;
-    border: 2px solid var();
-    background-color: var();
-    color: var();
-    opacity: 0.6;
+
+    color: var(--black);
+
+    opacity: 0.8;
+    background-color: var(--black-15);
+
+    transition: var(--transition);
+    transition-property: color,
+        background-color, opacity;
 }
+
 
 .button-scroll:hover,
 .button-scroll:focus {
+    color: var(--white);
     opacity: 1;
-    transform: scale(1.1);
+    background-color: var(--black);
+
 }
 
-.button-scroll-up {
-    bottom: 80px;
-    right: 20px;
+@media (min-width: 768px) {
+    .button-scroll {
+        right: 20px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .contact-btn {
+        max-width: 210px;
+    }
+
+    .mobile-menu-btn-link {
+        display: none;
+    }
 }
 
-.button-scroll-down {
-    bottom: 20px;
-    right: 20px;
+/* ------------- Header -------------- */
+
+.header-btn-link {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .header-btn-link {
+        display: block;
+        margin-right: 16px;
+        margin-left: auto;
+        padding: 8px 20px;
+    }
+}
+
+/* -----------------  Hero  ------------------- */
+.hero-btn-link {
+    min-width: 100%;
+    margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+    .hero-btn-link {
+        min-width: 144px;
+        margin-bottom: 0;
+    }
+}
+
+/* ------------------- Footer Social Link ------------------- */
+.footer-social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--black);
+
+    background-color: transparent;
+
+    transition: var(--transition);
+    transition-property: background-color, color;
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+    color: var(--white);
+    background-color: var(--black);
 }

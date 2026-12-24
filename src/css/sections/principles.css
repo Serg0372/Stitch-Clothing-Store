@@ -1,0 +1,56 @@
+.principles-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.principles-title {
+    margin-bottom: 24px;
+}
+
+.principles-description {
+    margin-bottom: 32px;
+}
+
+.principles-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.principles-subtitle {
+    margin-bottom: 16px;
+    font-size: var(--fs-steps);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-logo);
+}
+
+@media screen and (min-width: 768px) {
+
+    .principles-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+    .principles-item {
+        width: calc((100% - 24px)/2);
+    }
+
+}
+
+@media screen and (min-width: 1440px) {
+
+    .principles-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 80px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .principles-wrapper {
+        width: calc((100% - 80px)/2);
+    }
+
+}

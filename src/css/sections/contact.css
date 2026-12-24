@@ -1,0 +1,30 @@
+.form-wrapper {
+    margin-bottom: 40px;
+}
+
+.contact-subtitle {
+    margin-bottom: 24px;
+
+    font-size: var(--fs-h2);
+    font-weight: var(--fw-semibold);
+    line-height: var(--lh-h2);
+    text-align: left;
+}
+
+.contact-text {
+    margin-bottom: 32px;
+    font-size: var(--fs-desc-tx);
+}
+
+@media screen and (min-width: 1440px) {
+    .contact-container {
+        display: flex;
+        gap: 80px;
+        align-items: center;
+    }
+
+    .form-wrapper {
+        margin-bottom: 0;
+    }
+
+}

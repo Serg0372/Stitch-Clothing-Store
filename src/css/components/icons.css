@@ -1,80 +1,108 @@
 /* ---------------- Header & General Logo ---------------- */
 .logo {
-    display: block;
+    display: flex;
+    gap: 4px;
+
+    padding: 10px;
+
+    font-size: var(--fs-logo);
+    font-weight: var(--fw-medium);
+    line-height: var(--lh-logo);
+
+    background-color: transparent;
+
+    transition: var(--transition);
+    transition-property: background-color, color;
+}
+
+.header-logo {
+    animation: logo linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 20px;
+}
+
+@media (max-width: 767.96px) {
+    @keyframes logo {
+        from {
+            font-size: var(--fs-logo);
+            font-weight: var(--fw-medium);
+        }
+
+        to {
+            font-size: var(--fs-h3);
+            font-weight: var(--fw-medium);
+        }
+    }
+}
+
+.logo:hover,
+.logo:focus {
+    color: var(--white);
+    background-color: var(--black);
 }
 
 .logo-icon {
-    width: px;
-    height: px;
-    fill: var();
-    transition: fill var(--transition);
+    width: 42px;
+    height: 42px;
 }
 
-.logo:hover .logo-icon,
-.logo:focus .logo-icon {
-    fill: var();
+.header-logo-icon {
+    animation: header-logo linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 20px;
+}
+
+@media (max-width: 767.96px) {
+    @keyframes header-logo {
+        from {
+            width: 42px;
+            height: 42px;
+        }
+
+        to {
+            width: 32px;
+            height: 32px;
+        }
+    }
+}
+
+@media (min-width: 768px) {
+
+    .header-logo {
+        margin-right: auto;
+    }
+}
+
+/*--------------  Footer  ------------------*/
+.footer-logo {
+    width: fit-content;
+    margin: 0 auto;
+    margin-bottom: 32px;
+    font-size: var(--fs-logo-footer);
+}
+
+.footer-icon {
+    width: 50px;
+    height: 50px;
+}
+
+@media screen and (min-width: 1440px) {
+    .footer-logo {
+        align-items: center;
+        margin: 0;
+    }
+
+    .footer-icon {
+        width: 28px;
+        height: 28px;
+    }
 }
 
 
-/* ---------------- Burger Menu icon ---------------- */
-.burger-icon {
-    width: 24px;
-    height: 24px;
-    fill: var();
-    stroke: var();
-    transition: fill var(--transition), stroke var(--transition);
-}
-
-.burger-menu:hover .burger-icon,
-.burger-menu:focus .burger-icon {
-    fill: var();
-    stroke: var();
-}
-
-
-/* ---------------- Button Close icon ---------------- */
-.button-close-icon {
-    fill: none;
-    stroke: var();
-    transition: stroke var(--transition);
-}
-
-.button-close:hover .button-close-icon,
-.button-close:focus .button-close-icon {
-    stroke: var();
-}
 
 
 /* ---------------- Button Scroll icon ---------------- */
+
 .button-scroll-icon {
-    fill: var();
-    transition: fill var(--transition), transform var(--transition);
+    transform: rotate(-180deg);
 }
-
-.button-scroll-up .button-scroll-icon {
-    transform: rotate(-90deg);
-}
-
-.button-scroll-down .button-scroll-icon {
-    transform: rotate(90deg);
-}
-
-.button-scroll:hover .button-scroll-icon,
-.button-scroll:focus .button-scroll-icon {
-    fill: var();
-}
-
-/* ---------------- Social icon ---------------- */
-.social-icon {
-    fill: var();
-    transition: fill var(--transition);
-}
-
-.social-link:hover .social-icon,
-.social-link:focus .social-icon {
-    fill: var();
-}
-
-@media screen and (min-width: 768px) {}
-
-@media screen and (min-width: 1200px) {}

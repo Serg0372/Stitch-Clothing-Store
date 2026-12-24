@@ -1,38 +1,55 @@
-<section class="section-contact-section">
-  <div class="container-contact-container">
+<section class="section contact-section" id="contact">
+  <div class="container contact-container">
     <div class="form-wrapper">
-      <h2 class="section-title-contact-title">Bring Your Vision to Life</h2>
+      <h2 class="section-title contact-title sr-only">Contact</h2>
+      <p class="contact-subtitle">Bring Your Vision to Life</p>
       <p class="contact-text"
-        >You're in the right place. Share your thoughts with us, and we'll collaborate to make your
-        concept a reality.</p
+        >You're in the right place. Share your thoughts with us, and we&#39;ll collaborate to make
+        your concept a reality.</p
       >
-      <form action="" class="contact-form">
-        <label class="contact-field" id="user-name">
+      <form class="contact-form">
+        <label class="contact-field form-label" id="user-name">
           Name*
-          <input class="contact-input" type="text" name="user-name" placeholder="Your name" />
+          <input
+            class="contact-input form-input"
+            type="text"
+            name="user-name"
+            placeholder="Your name"
+            autocomplete="name"
+            pattern="[a-zA-Zа-яА-ЯіІїЇєЄґҐ'’ -]+"
+            title="Only letters, spaces, and hyphens are allowed"
+            required />
         </label>
-        <label class="contact-field" id="user-email"
+        <label class="contact-field form-label" id="user-email"
           >Email*
-          <input class="contact-input" type="email" name="user-email" placeholder="Your email" />
+          <input
+            class="contact-input form-input"
+            type="email"
+            name="user-email"
+            placeholder="Your email"
+            autocomplete="email"
+            title="Enter a valid email address"
+            required />
         </label>
-        <label class="contact-field" id="user-text"
+        <label class="contact-field form-label" id="user-text"
           >Describe Your Vision
           <textarea
-            class="contact-texteria"
+            class="contact-textarea"
             placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
             name="user-text"></textarea>
         </label>
-        <button class="btn contact-btn" type="submit">Start the Conversation</button></form
-      ></div
-    >
-    <source
-      class="contact-img-wrapper"
-      srcset="/src/images/contact/contact.jpg 1x, /src/images/contact/contact@2x.jpg 2x" />
-    <img
-      class="contact-img"
-      src="/src/images/contact/contact.jpg"
-      width="616"
-      height="734"
-      alt="Open sketchbook with clothing design drawings on a table surrounded by fabric swatches, measuring tape, and pens" />
+        <button class="btn contact-btn" type="submit">Start the Conversation</button>
+      </form>
+    </div>
+
+    <div class="contact-img-wrapper img-wrapper">
+      <img
+        class="contact-img"
+        src="./src/images/contact/contact.jpg"
+        srcset="./src/images/contact/contact.jpg 1x, ./src/images/contact/contact@2x.jpg 2x"
+        width="616"
+        height="734"
+        alt="Open sketchbook with clothing design drawings on a table surrounded by fabric swatches, measuring tape, and pens" />
+    </div>
   </div>
 </section>
