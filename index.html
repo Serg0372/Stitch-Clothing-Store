@@ -72,15 +72,23 @@
 
       <a class="btn hero-btn-link" href="#process"> How It Works </a>
     </div>
-    <div class="hero-img-wrapper img-wrapper hero-item">
+
+    <picture class="hero-img-wrapper img-wrapper hero-item">
+      <source
+        type="image/webp"
+        srcset="./assets/hero-Dg4RRpaB.webp 1x, ./assets/hero@2x-DZPLj8Xw.webp 2x"
+        sizes="(max-width: 767px) 335px, 100vw" />
       <img
         class="hero-img img"
         src="./assets/hero-B1Yc1J8s.jpg"
         srcset="./assets/hero-B1Yc1J8s.jpg 1x, ./assets/hero@2x-C9Azc8uN.jpg 2x"
+        sizes="(max-width: 767px) 335px, 100vw"
         alt="Two models wearing oversized jackets and cargo pants standing against a studio wall"
         width="335"
-        height="188" />
-    </div>
+        height="188"
+        fetchpriority="high"
+        decoding="sync" />
+    </picture>
   </div>
 </section>
 
@@ -208,68 +216,122 @@
     <ul class="works-list">
       <li class="works-item">
         <div class="img-wrapper">
-          <img
-            class="works-photo"
-            src="./assets/portfolio1-DX4kk6eL.jpg"
-            srcset="./assets/portfolio1-DX4kk6eL.jpg 1x, ./assets/portfolio1@2x-DEwXsS4l.jpg 2x"
-            alt="Man walking down a narrow street wearing an embroidered bomber jacket"
-            width="634"
-            height="356" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/portfolio1-CwJ1DftJ.webp 1x, ./assets/portfolio1@2x-g669af2v.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px" />
+            <img
+              class="works-photo"
+              src="./assets/portfolio1-DX4kk6eL.jpg"
+              srcset="./assets/portfolio1-DX4kk6eL.jpg 1x, ./assets/portfolio1@2x-DEwXsS4l.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px"
+              alt="Man walking down a narrow street wearing an embroidered bomber jacket"
+              width="634"
+              height="356"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
       </li>
       <li class="works-item">
         <div class="img-wrapper">
-          <img
-            class="works-photo"
-            src="./assets/portfolio2-i0ErCH54.jpg"
-            srcset="./assets/portfolio2-i0ErCH54.jpg 1x, ./assets/portfolio2@2x-MEWkAWdm.jpg 2x"
-            alt="Young woman with curly hair sitting on concrete steps in an oversized hoodie"
-            width="634"
-            height="356" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/portfolio2-C8nozZql.webp 1x, ./assets/portfolio2@2x-D_Cao7Qr.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px" />
+            <img
+              class="works-photo"
+              src="./assets/portfolio2-i0ErCH54.jpg"
+              srcset="./assets/portfolio2-i0ErCH54.jpg 1x, ./assets/portfolio2@2x-MEWkAWdm.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px"
+              alt="Young woman with curly hair sitting on concrete steps in an oversized hoodie"
+              width="634"
+              height="356"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
       </li>
       <li class="works-item">
         <div class="img-wrapper">
-          <img
-            class="works-photo"
-            src="./assets/portfolio3-CdldkLdl.jpg"
-            srcset="./assets/portfolio3-CdldkLdl.jpg 1x, ./assets/portfolio3@2x-ByhSWktP.jpg 2x"
-            alt="Man in a denim jacket and relaxed trousers crossing a busy city crosswalk"
-            width="634"
-            height="356" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/portfolio3-SVrCxreJ.webp 1x, ./assets/portfolio3@2x-CMrw30rC.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px" />
+            <img
+              class="works-photo"
+              src="./assets/portfolio3-CdldkLdl.jpg"
+              srcset="./assets/portfolio3-CdldkLdl.jpg 1x, ./assets/portfolio3@2x-ByhSWktP.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px"
+              alt="Man in a denim jacket and relaxed trousers crossing a busy city crosswalk"
+              width="634"
+              height="356"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
       </li>
       <li class="works-item">
         <div class="img-wrapper">
-          <img
-            class="works-photo"
-            src="./assets/portfolio4-DlQ-5z69.jpg"
-            srcset="./assets/portfolio4-DlQ-5z69.jpg 1x, ./assets/portfolio4@2x-D17mFiWH.jpg 2x"
-            alt="Person in a utility vest sitting on a rooftop ledge overlooking a city skyline"
-            width="634"
-            height="356" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/portfolio4-B_9Cf4sO.webp 1x, ./assets/portfolio4@2x-nZJlnaZT.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px" />
+            <img
+              class="works-photo"
+              src="./assets/portfolio4-DlQ-5z69.jpg"
+              srcset="./assets/portfolio4-DlQ-5z69.jpg 1x, ./assets/portfolio4@2x-D17mFiWH.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px"
+              alt="Person in a utility vest sitting on a rooftop ledge overlooking a city skyline"
+              width="634"
+              height="356"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
       </li>
       <li class="works-item">
         <div class="img-wrapper">
-          <img
-            class="works-photo"
-            src="./assets/portfolio5-CCtcZpIp.jpg"
-            srcset="./assets/portfolio5-CCtcZpIp.jpg 1x, ./assets/portfolio5@2x-D8xIS3rb.jpg 2x"
-            alt="Smiling woman in a dark coat sitting by a train window looking out at the landscape"
-            width="634"
-            height="356" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/portfolio5-CFwoxVzm.webp 1x, ./assets/portfolio5@2x-CueE2XRS.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px" />
+            <img
+              class="works-photo"
+              src="./assets/portfolio5-CCtcZpIp.jpg"
+              srcset="./assets/portfolio5-CCtcZpIp.jpg 1x, ./assets/portfolio5@2x-D8xIS3rb.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px"
+              alt="Smiling woman in a dark coat sitting by a train window looking out at the landscape"
+              width="634"
+              height="356"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
       </li>
       <li class="works-item">
         <div class="img-wrapper">
-          <img
-            class="works-photo"
-            src="./assets/portfolio6-Rnac0i71.jpg"
-            srcset="./assets/portfolio6-Rnac0i71.jpg 1x, ./assets/portfolio6@2x-BKPjJe2t.jpg 2x"
-            alt="Close-up of a custom denim jacket sleeve with an embroidered star patch hanging against a brick wall"
-            width="634"
-            height="356" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/portfolio6-LNOx0cjY.webp 1x, ./assets/portfolio6@2x-hwmqhJC0.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px" />
+            <img
+              class="works-photo"
+              src="./assets/portfolio6-Rnac0i71.jpg"
+              srcset="./assets/portfolio6-Rnac0i71.jpg 1x, ./assets/portfolio6@2x-BKPjJe2t.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 634px"
+              alt="Close-up of a custom denim jacket sleeve with an embroidered star patch hanging against a brick wall"
+              width="634"
+              height="356"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
       </li>
     </ul>
@@ -308,14 +370,23 @@
       </ul>
     </div>
     <div class="principles-img-wrapper principles-wrapper img-wrapper">
-      <img
-        class="principles-img"
-        src="./assets/about-IQfIxSiW.jpg"
-        srcset="./assets/about-IQfIxSiW.jpg 1x, ./assets/about@2x-BrtlQ08x.jpg 2x"
-        alt="Craftsperson working on dark fabric at a sewing machine in a studio with hanging textiles"
-        width="616"
-        height="658"
-    /></div>
+      <picture>
+        <source
+          type="image/webp"
+          srcset="./assets/about-CVKeHc8U.webp 1x, ./assets/about@2x-Dn_VHasl.webp 2x"
+          sizes="(max-width: 767px) 335px, (max-width: 1439px) 704px, 616px" />
+        <img
+          class="principles-img"
+          src="./assets/about-IQfIxSiW.jpg"
+          srcset="./assets/about-IQfIxSiW.jpg 1x, ./assets/about@2x-BrtlQ08x.jpg 2x"
+          sizes="(max-width: 767px) 335px, (max-width: 1439px) 704px, 616px"
+          alt="Craftsperson working on dark fabric at a sewing machine in a studio with hanging textiles"
+          width="616"
+          height="658"
+          loading="lazy"
+          decoding="async" />
+      </picture>
+    </div>
   </div>
 </section>
 
@@ -325,13 +396,22 @@
     <ul class="materials-list">
       <li class="materials-item">
         <div class="img-wrapper materials-img-wrapper">
-          <img
-            class="materials-img"
-            src="./assets/material1-CoGb2WOR.jpg"
-            srcset="./assets/material1-CoGb2WOR.jpg 1x, ./assets/material1@2x-D_WU6Cur.jpg 2x"
-            alt=""
-            width="253"
-            height="873" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/material1-DwBzh6_2.webp 1x, ./assets/material1@2x-BItw03FJ.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px" />
+            <img
+              class="materials-img"
+              src="./assets/material1-CoGb2WOR.jpg"
+              srcset="./assets/material1-CoGb2WOR.jpg 1x, ./assets/material1@2x-D_WU6Cur.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px"
+              alt=""
+              width="253"
+              height="873"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
         <div class="materials-text-wrapper">
           <p class="materials-subtitle">Raw Selvedge Denim</p>
@@ -343,13 +423,22 @@
       </li>
       <li class="materials-item">
         <div class="img-wrapper materials-img-wrapper">
-          <img
-            class="materials-img"
-            src="./assets/material2-BkWLg4Lf.jpg"
-            srcset="./assets/material2-BkWLg4Lf.jpg 1x, ./assets/material2@2x-OV0-U6Nl.jpg 2x"
-            alt=""
-            width="253"
-            height="873" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/material2-KVWXT7BX.webp 1x, ./assets/material2@2x-oqPU1Lmb.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px" />
+            <img
+              class="materials-img"
+              src="./assets/material2-BkWLg4Lf.jpg"
+              srcset="./assets/material2-BkWLg4Lf.jpg 1x, ./assets/material2@2x-OV0-U6Nl.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px"
+              alt=""
+              width="253"
+              height="873"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
         <div class="materials-text-wrapper">
           <p class="materials-subtitle">Technical Ripstop</p>
@@ -361,13 +450,22 @@
       </li>
       <li class="materials-item">
         <div class="img-wrapper materials-img-wrapper">
-          <img
-            class="materials-img"
-            src="./assets/material3-B026XblF.jpg"
-            srcset="./assets/material3-B026XblF.jpg 1x, ./assets/material3@2x-R7-Mg43k.jpg 2x"
-            alt=""
-            width="253"
-            height="873" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/material3-OmLrFJWt.webp 1x, ./assets/material3@2x-DCy2sVGs.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px" />
+            <img
+              class="materials-img"
+              src="./assets/material3-B026XblF.jpg"
+              srcset="./assets/material3-B026XblF.jpg 1x, ./assets/material3@2x-R7-Mg43k.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px"
+              alt=""
+              width="253"
+              height="873"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
         <div class="materials-text-wrapper">
           <p class="materials-subtitle">Heavy-Grain Leather</p>
@@ -379,13 +477,22 @@
       </li>
       <li class="materials-item">
         <div class="img-wrapper materials-img-wrapper">
-          <img
-            class="materials-img"
-            src="./assets/material4-DPo4baGq.jpg"
-            srcset="./assets/material4-DPo4baGq.jpg 1x, ./assets/material4@2x-D02AXvkn.jpg 2x"
-            alt=""
-            width="253"
-            height="873" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/material4-DEI2pRz2.webp 1x, ./assets/material4@2x-B78Oi04o.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px" />
+            <img
+              class="materials-img"
+              src="./assets/material4-DPo4baGq.jpg"
+              srcset="./assets/material4-DPo4baGq.jpg 1x, ./assets/material4@2x-D02AXvkn.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px"
+              alt=""
+              width="253"
+              height="873"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
         <div class="materials-text-wrapper">
           <p class="materials-subtitle">Heavyweight Fleece</p>
@@ -397,13 +504,22 @@
       </li>
       <li class="materials-item">
         <div class="img-wrapper materials-img-wrapper">
-          <img
-            class="materials-img"
-            src="./assets/material5-D9V1Q6kf.jpg"
-            srcset="./assets/material5-D9V1Q6kf.jpg 1x, ./assets/material5@2x-CHaf7VTi.jpg 2x"
-            alt=""
-            width="253"
-            height="873" />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/material5-DRqLPkox.webp 1x, ./assets/material5@2x-_YAPaGiI.webp 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px" />
+            <img
+              class="materials-img"
+              src="./assets/material5-D9V1Q6kf.jpg"
+              srcset="./assets/material5-D9V1Q6kf.jpg 1x, ./assets/material5@2x-CHaf7VTi.jpg 2x"
+              sizes="(max-width: 767px) 335px, (max-width: 1439px) 340px, 253px"
+              alt=""
+              width="253"
+              height="873"
+              loading="lazy"
+              decoding="async" />
+          </picture>
         </div>
         <div class="materials-text-wrapper">
           <p class="materials-subtitle">Duck Canvas</p>
@@ -518,13 +634,22 @@
     </div>
 
     <div class="contact-img-wrapper img-wrapper">
-      <img
-        class="contact-img"
-        src="./assets/contact-ChOD6m2P.jpg"
-        srcset="./assets/contact-ChOD6m2P.jpg 1x, ./assets/contact@2x-lI4TBVlt.jpg 2x"
-        width="616"
-        height="734"
-        alt="Open sketchbook with clothing design drawings on a table surrounded by fabric swatches, measuring tape, and pens" />
+      <picture>
+        <source
+          type="image/webp"
+          srcset="./assets/contact-DrRNm5nJ.webp 1x, ./assets/contact@2x-CRhHVfx2.webp 2x"
+          sizes="(max-width: 767px) 335px, (max-width: 1279px) 704px, 616px" />
+        <img
+          class="contact-img"
+          src="./assets/contact-ChOD6m2P.jpg"
+          srcset="./assets/contact-ChOD6m2P.jpg 1x, ./assets/contact@2x-lI4TBVlt.jpg 2x"
+          sizes="(max-width: 767px) 335px, (max-width: 1439px) 704px, 616px"
+          width="616"
+          height="734"
+          alt="Open sketchbook with clothing design drawings on a table surrounded by fabric swatches, measuring tape, and pens"
+          loading="lazy"
+          decoding="async" />
+      </picture>
     </div>
   </div>
 </section>
