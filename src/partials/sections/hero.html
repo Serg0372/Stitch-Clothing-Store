@@ -9,14 +9,22 @@
 
       <a class="btn hero-btn-link" href="#process"> How It Works </a>
     </div>
-    <div class="hero-img-wrapper img-wrapper hero-item">
+
+    <picture class="hero-img-wrapper img-wrapper hero-item">
+      <source
+        type="image/webp"
+        srcset="./src/images/hero/hero.webp 1x, ./src/images/hero/hero@2x.webp 2x"
+        sizes="(max-width: 767px) 335px, 100vw" />
       <img
         class="hero-img img"
         src="./src/images/hero/hero.jpg"
         srcset="./src/images/hero/hero.jpg 1x, ./src/images/hero/hero@2x.jpg 2x"
+        sizes="(max-width: 767px) 335px, 100vw"
         alt="Two models wearing oversized jackets and cargo pants standing against a studio wall"
         width="335"
-        height="188" />
-    </div>
+        height="188"
+        fetchpriority="high"
+        decoding="sync" />
+    </picture>
   </div>
 </section>

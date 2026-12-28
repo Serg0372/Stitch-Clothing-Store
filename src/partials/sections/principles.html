@@ -30,13 +30,22 @@
       </ul>
     </div>
     <div class="principles-img-wrapper principles-wrapper img-wrapper">
-      <img
-        class="principles-img"
-        src="./src/images/about/about.jpg"
-        srcset="./src/images/about/about.jpg 1x, ./src/images/about/about@2x.jpg 2x"
-        alt="Craftsperson working on dark fabric at a sewing machine in a studio with hanging textiles"
-        width="616"
-        height="658"
-    /></div>
+      <picture>
+        <source
+          type="image/webp"
+          srcset="./src/images/about/about.webp 1x, ./src/images/about/about@2x.webp 2x"
+          sizes="(max-width: 767px) 335px, (max-width: 1439px) 704px, 616px" />
+        <img
+          class="principles-img"
+          src="./src/images/about/about.jpg"
+          srcset="./src/images/about/about.jpg 1x, ./src/images/about/about@2x.jpg 2x"
+          sizes="(max-width: 767px) 335px, (max-width: 1439px) 704px, 616px"
+          alt="Craftsperson working on dark fabric at a sewing machine in a studio with hanging textiles"
+          width="616"
+          height="658"
+          loading="lazy"
+          decoding="async" />
+      </picture>
+    </div>
   </div>
 </section>
