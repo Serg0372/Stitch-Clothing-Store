@@ -1,135 +1,45 @@
 # Stitch Clothing Store
 
-Адаптивний односторінковий сайт бренду індивідуального одягу Stitch, створений на базі Vite.
+Адаптивний лендинг для бренду індивідуального одягу **Stitch**. Сайт знайомить із філософією бренду, процесом пошиття, портфоліо, матеріалами, принципами роботи та контактами.
 
-## Про проєкт
+**Live Demo:** [https://serg0372.github.io/Stitch-Clothing-Store/](https://serg0372.github.io/Stitch-Clothing-Store/)
 
-Сайт знайомить відвідувачів з філософією бренду, процесом створення одягу, портфоліо робіт,
-матеріалами, принципами роботи, відгуками та контактами.
+## PageSpeed Insights
 
-## Технології
+| Метрика | Мобільний | Комп'ютер |
+| :--- | :---: | :---: |
+| Ефективність | 99 | 100 |
+| Доступність | 100 | 100 |
+| Оптимальні методи | 100 | 100 |
+| SEO | 100 | 100 |
+| Агентний вебперегляд | 2/2 | 2/2 |
 
-- HTML5
-- CSS3:
-  - Flexbox
-  - CSS Custom Properties
-  - медіазапити
-  - підхід Mobile First
-- Vanilla JavaScript
-- Vite
-- HTML partials через `vite-plugin-html-inject`
-- PostCSS і `postcss-sort-media-queries`
-- `vite-plugin-full-reload`
-- `modern-normalize`
-- Stylelint
-- gh-pages
+## Стек
 
-## Можливості
+- **HTML5 / CSS3** — Mobile First, Flexbox, CSS Custom Properties, `modern-normalize`
+- **JavaScript (Vanilla)** — мобільне меню (focus trap, `Escape`, scroll lock) та кнопка повернення догори
+- **Збірка та деплой** — Vite (`vite-plugin-html-inject`, `postcss-sort-media-queries`), Stylelint, GitHub Pages
 
-- Адаптивна верстка для мобільних і десктопних розмірів екрана.
-- Семантична розмітка й ARIA-атрибути.
-- Модульні HTML partials для секцій, header, footer і мобільного меню.
-- Модульна структура CSS-коду за base, components, layout і sections.
-- Мобільне меню з керуванням фокусом та підтримкою клавіші `Escape`.
-- Блокування прокрутки сторінки під час відкритого меню.
-- Автоматичне закриття меню при переході на десктопну ширину екрана.
-- Кнопка прокрутки сторінки до hero-секції.
-- Стилі станів наведення та фокуса.
-- Зображення для стандартних і Retina-дисплеїв через `srcset`.
-- Локальні шрифти WOFF2.
-- SVG-спрайт іконок.
-- Favicon-набір і Web App Manifest.
-- Автоматичне перезавантаження сторінки під час зміни HTML-файлів.
+## Особливості реалізації
 
-## Секції
-
-- Hero
-- Manifesto
-- Process
-- Latest Creations
-- Principles
-- Materials
-- Testimonials
-- Contact
+- Модульна архітектура: HTML-партіали та CSS, розділений на `base`, `components`, `layout`, `sections`.
+- Семантична розмітка з урахуванням доступності (ARIA-атрибути, видимі стани `:focus` та `:hover`).
+- Оптимізована графіка: `srcset` для Retina-дисплеїв, SVG-спрайт для іконок, локальні шрифти `.woff2`.
 
 ## Структура проєкту
 
 ```text
-.
 ├── public/
-│   ├── favicon/          # Favicon і Web App Manifest
-│   ├── fonts/            # Локальні шрифти WOFF2
-│   └── icons/            # SVG-спрайт
+│   ├── favicon/        # Favicon і Web App Manifest
+│   ├── fonts/          # Локальні шрифти WOFF2
+│   └── icons/          # SVG-спрайт
 ├── src/
-│   ├── css/
-│   │   ├── base/        # Змінні, скидання стилів і шрифти
-│   │   ├── components/  # Кнопки, форми, іконки та меню
-│   │   ├── layout/      # Header і footer
-│   │   ├── sections/    # Стилі секцій сторінки
-│   │   └── styles.css   # Точка імпорту CSS-файлів
-│   ├── images/          # Зображення сторінки
-│   ├── js/
-│   │   ├── main.js
-│   │   └── components/
-│   │       └── mobile-menu.js
-│   └── partials/
-│       ├── global/      # Header, footer і мобільне меню
-│       └── sections/    # Секції односторінкового сайту
+│   ├── css/            # base, components, layout, sections
+│   ├── images/         # Оптимізовані зображення
+│   ├── js/             # main.js та компоненти (mobile-menu.js)
+│   └── partials/       # global/ (header, footer, menu) та sections/
 ├── index.html
 ├── package.json
-├── vite.config.js
-└── README.md
-```
+└── vite.config.js
 
-## Встановлення
 
-Переконайтеся, що встановлено Node.js.
-
-```bash
-npm install
-```
-
-## Запуск
-
-```bash
-npm run dev
-```
-
-Після запуску Vite покаже у терміналі адресу локального сервера, зазвичай
-`http://localhost:5173/`.
-
-## Збірка
-
-Створення production-збірки:
-
-```bash
-npm run build
-```
-
-Готові файли зберігатимуться в директорії `dist`.
-
-Локальний перегляд готової збірки:
-
-```bash
-npm run preview
-```
-
-## Публікація на GitHub Pages
-
-```bash
-npm run deploy
-```
-
-Скрипт попередньо запускає production-збірку та публікує вміст директорії `dist`.
-
-## Особливості збірки
-
-- Для готової збірки використовується відносний базовий шлях `./`.
-- У production-збірку автоматично знаходяться всі HTML-файли в корені проєкту.
-- Директорія `dist` очищується перед кожною збіркою.
-- Сторонні бібліотеки з `node_modules` групуються у vendor-файл.
-- CSS-медіазапити сортуються у порядку Mobile First.
-
-## Ліцензія
-
-ISC
