@@ -2,13 +2,14 @@
 
 Адаптивний лендинг для бренду індивідуального одягу **Stitch**. Сайт знайомить із філософією бренду, процесом пошиття, портфоліо, матеріалами, принципами роботи та контактами.
 
-**Live Demo:** [https://serg0372.github.io/Stitch-Clothing-Store/](https://serg0372.github.io/Stitch-Clothing-Store/)
+- **Live Demo:** [https://serg0372.github.io/Stitch-Clothing-Store/](https://serg0372.github.io/Stitch-Clothing-Store/)
+- **Figma:** [Макет: Stitch Clothing Store](https://www.figma.com/design/zwqu6qRyIMYdtzvkULTNfl/x-%E2%9C%85-Done---Stitch--Copy-?t=xuJ8rbAZPRo1spGf-0)
 
 ## PageSpeed Insights
 
 | Метрика | Мобільний | Комп'ютер |
 | :--- | :---: | :---: |
-| Ефективність | 99 | 100 |
+| Ефективність | 98 | 100 |
 | Доступність | 100 | 100 |
 | Оптимальні методи | 100 | 100 |
 | SEO | 100 | 100 |
@@ -41,5 +42,6 @@
 ├── index.html
 ├── package.json
 └── vite.config.js
+
 
 
